@@ -7,11 +7,13 @@
     "dev": "nuxt dev",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix",
+    "lint": "eslint . --cache --cache-strategy content --cache-location node_modules/.cache/eslint/",
+    "lint:fix": "eslint . --fix --cache --cache-strategy content --cache-location node_modules/.cache/eslint/",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "typecheck": "nuxt typecheck"
+    "typecheck": "nuxt typecheck",
+    "typecheck:tsc": "vue-tsc -b --noEmit",
+    "verify": "node scripts/verify.mjs"
   },
   "dependencies": {
     "@nuxt/fonts": "^1.2.2",
