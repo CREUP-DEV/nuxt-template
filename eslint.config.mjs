@@ -1,5 +1,7 @@
 // @ts-check
 import withNuxt from './.nuxt/eslint.config.mjs'
-import eslintPluginPrettierRecommended from 'eslint-plugin-prettier/recommended'
+import eslintConfigPrettier from 'eslint-config-prettier/flat'
 
-export default withNuxt([eslintPluginPrettierRecommended])
+// Formatting is oxfmt's (`pnpm format:check`); eslint-config-prettier only
+// turns off the rules that would fight it.
+export default withNuxt([eslintConfigPrettier])
