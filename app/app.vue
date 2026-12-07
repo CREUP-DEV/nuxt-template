@@ -2,7 +2,8 @@
 import { es } from '@nuxt/ui/locale'
 
 useHead({
-  title: 'CREUP',
+  // A page sets its own title (useSeoMeta({ title })); the site name follows it.
+  titleTemplate: (titleChunk) => (titleChunk ? `${titleChunk} | CREUP` : 'CREUP'),
   htmlAttrs: { lang: 'es' },
   meta: [
     { name: 'theme-color', content: '#792225' },
