@@ -17,8 +17,24 @@ logs
 .DS_Store
 .fleet
 .idea
+*.sw?
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Testing
+coverage
+
+# OS
+Thumbs.db
 
 # Local env files
 .env
 .env.*
 !.env.example
+
+# Local private documentation (AGENTS.md, "Working Rules"): server values,
+# working reports and anything that must not reach a public repository.
+/docs/private/
