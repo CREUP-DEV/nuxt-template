@@ -1,12 +1,18 @@
+# Why a dependency in package.json is not on a caret range (package.json has
+# no comments; AGENTS.md, "Dependencies"). Every other one takes `^`.
+#
+# - @nuxt/eslint (exact): a new release flags code, and `pnpm lint` must
+#   answer the same everywhere.
+# - @nuxt/a11y (exact): a pre-release, which may break in any version.
+# - typescript (`^6`): vue-tsc 3.4 loads `typescript/lib/tsc`, which
+#   TypeScript 7 no longer ships. Move to 7 once vue-tsc supports it.
+# - @types/node (`^24`): matches the oldest Node in `engines`, so the types
+#   never offer an API that Node lacks.
+
+# Dependencies allowed to run install scripts. pnpm >= 11 fails on any undeclared one.
 allowBuilds:
   '@parcel/watcher': true
   esbuild: true
   msgpackr-extract: false
   unrs-resolver: true
   vue-demi: true
-onlyBuiltDependencies:
-  - '@parcel/watcher'
-  - '@tailwindcss/oxide'
-  - esbuild
-  - unrs-resolver
-  - vue-demi
