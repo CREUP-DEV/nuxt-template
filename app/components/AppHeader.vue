@@ -4,7 +4,7 @@
       <UColorModeImage
         light="/img/creup-imagotipo.svg"
         dark="/img/creup-imagotipo-dark.svg"
-        alt="CREUP logo"
+        alt="CREUP"
         class="h-8 w-auto"
       />
     </template>
